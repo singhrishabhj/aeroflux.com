@@ -1,0 +1,179 @@
+Now review the entire website carefully and upgrade everything to make it look even more premium, modern, futuristic, and production-ready.
+
+IMPORTANT:
+Do a full premium UI/UX redesign pass across the entire website.
+
+The current website should be transformed into a world-class industrial technology website that feels polished, premium, luxurious, and enterprise-level.
+
+Focus heavily on:
+- visual hierarchy
+- premium spacing
+- luxury UI design
+- modern animations
+- smooth interactions
+- professional industrial-tech branding
+- cleaner typography
+- advanced section layouts
+- premium responsiveness
+- trust-building aesthetics
+
+MAKE THE WEBSITE FEEL:
+- more expensive
+- more futuristic
+- more interactive
+- more cinematic
+- more luxurious
+- more technologically advanced
+
+DESIGN IMPROVEMENTS REQUIRED:
+
+1. PREMIUM HERO ENHANCEMENT
+- Improve hero section layout
+- Add stronger typography hierarchy
+- Add cinematic lighting effects
+- Add subtle animated background movement
+- Add floating industrial product visuals
+- Add moving airflow wave effects
+- Add glow beneath product renders
+- Improve banner transitions
+- Make the hero section feel more immersive
+
+2. ADD FLOATING WHATSAPP BUTTON
+Create a premium floating WhatsApp button on the bottom-right corner.
+
+Requirements:
+- Floating sticky position
+- Modern circular glassmorphism design
+- WhatsApp green glow effect
+- Pulse animation
+- Smooth hover interaction
+- Tooltip:
+  “Chat With Us”
+- Mobile responsive
+- Always visible while scrolling
+
+3. ADD BANNER SECTION
+Create a dedicated premium banner section for future marketing banners.
+
+Requirements:
+- Full-width premium section
+- Support image/video banners
+- Smooth carousel slider
+- Auto-slide functionality
+- Glassmorphism overlays
+- CTA buttons
+- Premium animations
+- Future-ready dynamic layout
+
+Banner examples:
+- New Product Launches
+- Industrial Projects
+- HVAC Solutions
+- HEPA Technology
+- Certifications
+- Client Success Stories
+
+4. IMPROVE PRODUCT CARDS
+Make all product cards more premium:
+- Glassmorphism UI
+- Better shadows
+- Hover zoom effect
+- Border glow animation
+- Floating motion
+- Better spacing
+- More premium typography
+- Modern icon styling
+
+5. INDUSTRIES SECTION UPGRADE
+- Add animated icons
+- Add subtle moving background elements
+- Improve hover interactions
+- Add premium transitions
+- Increase whitespace
+- Make cards more elegant
+
+6. PREMIUM ANIMATIONS
+Improve all animations using Framer Motion:
+- Smooth fade-ins
+- Scroll reveal animations
+- Floating product motion
+- Airflow particle movement
+- Hover interactions
+- Cinematic transitions
+- Gradient lighting effects
+
+7. PREMIUM BACKGROUND EFFECTS
+Add:
+- soft blue gradient lighting
+- animated particles
+- blurred glowing circles
+- airflow-inspired motion graphics
+- premium futuristic ambiance
+
+8. PREMIUM SECTION DIVIDERS
+Use:
+- curved section transitions
+- glowing divider lines
+- subtle wave separators
+- futuristic layout transitions
+
+9. TYPOGRAPHY IMPROVEMENTS
+Improve typography hierarchy:
+- larger bold headings
+- cleaner paragraph spacing
+- premium modern font styling
+- improved readability
+
+Use:
+- Inter
+- Space Grotesk
+- Poppins
+
+10. PREMIUM BUTTON REDESIGN
+Redesign all buttons:
+- glowing hover effect
+- smooth hover lift
+- animated gradient border
+- premium shadows
+- glassmorphism effect
+
+11. PREMIUM FOOTER REDESIGN
+Upgrade footer:
+- darker luxury background
+- better spacing
+- subtle glowing accents
+- social hover animations
+- premium corporate feel
+
+12. MOBILE EXPERIENCE IMPROVEMENT
+Ensure the website looks premium on:
+- mobile
+- tablet
+- desktop
+
+Improve:
+- mobile navbar
+- spacing
+- responsiveness
+- animations
+- typography scaling
+
+13. PERFORMANCE OPTIMIZATION
+Optimize:
+- image loading
+- animation performance
+- responsiveness
+- smooth scrolling
+- code structure
+
+14. FINAL VISUAL QUALITY
+The final website should feel:
+- modern SaaS quality
+- luxury industrial-tech branding
+- globally competitive
+- production-ready
+- visually stunning
+- highly polished
+
+FINAL IMPORTANT INSTRUCTION:
+Do a complete premium redesign pass and improve every section visually and structurally until the website feels like a premium global engineering technology brand website rather than a normal industrial company website.

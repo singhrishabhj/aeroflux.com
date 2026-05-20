@@ -9,7 +9,6 @@ import {
   PanelTop, 
   CircleDashed 
 } from "lucide-react";
-import { Card, CardContent } from "@/components/ui/card";
 
 const products = [
   {
@@ -83,7 +82,7 @@ const itemVariants = {
 
 export function Products() {
   return (
-    <section id="products" className="py-24 bg-section relative overflow-hidden">
+    <section id="products" className="py-24 bg-gradient-to-b from-background via-muted/30 to-background relative overflow-hidden">
       <div className="container mx-auto px-4 md:px-6">
         <div className="text-center max-w-3xl mx-auto mb-16">
           <motion.div
@@ -124,16 +123,20 @@ export function Products() {
             const Icon = product.icon;
             return (
               <motion.div key={idx} variants={itemVariants} className="h-full">
-                <Card className="h-full bg-card border-border/50 hover:border-accent/50 transition-all duration-300 hover:shadow-[0_10px_40px_-10px_rgba(6,182,212,0.15)] group hover:-translate-y-1">
-                  <CardContent className="p-6 flex flex-col h-full">
-                    <div className="w-12 h-12 rounded-lg bg-primary/5 group-hover:bg-accent/10 flex items-center justify-center mb-6 transition-colors">
-                      <Icon className="w-6 h-6 text-primary group-hover:text-accent transition-colors" />
-                    </div>
-                    <h3 className="text-xl font-bold text-foreground mb-2 group-hover:text-primary transition-colors">{product.name}</h3>
-                    <p className="text-sm font-medium text-accent mb-3">{product.subtitle}</p>
-                    <p className="text-foreground/60 text-sm mt-auto leading-relaxed">{product.description}</p>
-                  </CardContent>
-                </Card>
+                <div 
+                  data-testid={`card-product-${idx}`}
+                  className="relative group h-full rounded-2xl border border-border/60 bg-white/80 backdrop-blur-sm hover:border-accent/50 hover:shadow-[0_20px_60px_-15px_rgba(6,182,212,0.2)] hover:-translate-y-2 transition-all duration-500 overflow-hidden p-6 flex flex-col cursor-pointer"
+                >
+                  <div className="absolute top-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-accent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
+                  
+                  <div className="w-14 h-14 rounded-2xl bg-gradient-to-br from-primary/5 to-accent/10 group-hover:from-primary/10 group-hover:to-accent/20 flex items-center justify-center mb-5 transition-all duration-300">
+                    <Icon className="w-7 h-7 text-primary/70 group-hover:text-accent transition-colors duration-300" />
+                  </div>
+                  
+                  <h3 className="text-lg font-bold text-foreground group-hover:text-primary transition-colors mb-1">{product.name}</h3>
+                  <p className="text-xs font-semibold text-accent/80 uppercase tracking-wider mb-3">{product.subtitle}</p>
+                  <p className="text-foreground/55 text-sm leading-relaxed mt-auto">{product.description}</p>
+                </div>
               </motion.div>
             );
           })}
