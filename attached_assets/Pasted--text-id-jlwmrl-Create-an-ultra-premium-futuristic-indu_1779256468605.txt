@@ -1,0 +1,276 @@
+```text id="jlwmrl"
+Create an ultra-premium futuristic industrial website for Aeroflux Filters Pvt. Ltd. that looks visually similar in quality and layout to a modern global clean-tech company website.
+
+IMPORTANT DESIGN DIRECTION:
+The website should have the same premium feel as high-end industrial and technology brands like:
+- Dyson
+- Honeywell
+- Siemens
+- Tesla Energy
+- Apple product pages
+
+The website should feel:
+- futuristic
+- ultra clean
+- luxurious
+- highly engineered
+- minimal
+- cinematic
+- premium corporate
+
+DO NOT create a traditional manufacturing website.
+
+The website must visually match modern premium landing pages with:
+- white luxury backgrounds
+- blue/cyan airflow lighting
+- floating product visuals
+- smooth animations
+- modern cards
+- glassmorphism
+- cinematic hero banners
+- large typography
+- premium spacing
+- ultra-modern UI/UX
+
+COLOR PALETTE:
+Use colors matching the Aeroflux logo:
+- Premium White background
+- Deep Navy Blue (#0B1F4D)
+- Royal Blue accents
+- Cyan glow highlights
+- Soft light grey sections
+- Subtle gradient overlays
+
+LOGO:
+I will upload the official Aeroflux logo separately.
+
+The website design must match the logo branding perfectly.
+
+NAVBAR:
+Create a premium floating glassmorphism navbar with:
+- Logo on left
+- Navigation centered
+- Premium CTA button on right
+
+Navbar links:
+- Home
+- Products
+- Industries
+- About
+- Contact
+
+Navbar behavior:
+- sticky while scrolling
+- blur background
+- premium hover animations
+- smooth transitions
+
+HERO SECTION:
+Create a cinematic premium hero section similar to high-end tech company websites.
+
+Layout:
+- Left side = large typography content
+- Right side = premium floating industrial filter product render
+
+Hero background:
+- clean white environment
+- industrial HVAC environment
+- airflow wave animations
+- subtle moving particles
+- glowing cyan airflow lines
+
+Create auto-sliding hero banners with smooth transitions.
+
+Banner 1:
+Heading:
+“Engineering Clean Air Solutions”
+
+Subheading:
+Advanced HVAC & HEPA filtration systems engineered for critical industrial environments.
+
+Banner 2:
+Heading:
+“Advanced Industrial Air Filtration”
+
+Subheading:
+High-performance filtration technology for pharmaceutical, healthcare, and manufacturing sectors.
+
+Banner 3:
+Heading:
+“Trusted HVAC & Cleanroom Filtration Experts”
+
+Subheading:
+Reliable airflow engineering designed for modern industrial infrastructure.
+
+HERO CTA BUTTONS:
+- Explore Products
+- Get In Touch
+
+Buttons must have:
+- premium glow
+- hover lift effect
+- modern shadow
+- glassmorphism styling
+
+HERO VISUALS:
+On the right side create:
+- floating HEPA filters
+- floating panel filters
+- circular filters
+- industrial product renders
+- animated airflow passing through products
+- glowing platform beneath products
+- subtle rotating particles
+
+Add floating statistics badges:
+- 99.97% HEPA Efficiency
+- EN1822 & EN779 Compliant
+- 15+ Years Expertise
+- Custom HVAC Solutions
+
+PRODUCTS SECTION:
+Create a premium product showcase section exactly like a modern tech product ecosystem.
+
+Section heading:
+“Complete Filtration Solutions”
+
+Create horizontal premium product cards for:
+- Pre Filters
+- Fine Filters
+- HEPA Filters
+- Pocket Filters
+- Carbon Filters
+- Dust Collectors
+- Air Terminal Products
+- Circular Filters
+
+Each product card should include:
+- premium product image
+- short technical subtitle
+- hover animation
+- premium border glow
+- clean typography
+- soft shadows
+- floating interaction effect
+
+INDUSTRIES SECTION:
+Create premium icon-based industry cards for:
+- Pharmaceutical
+- Hospitals
+- Manufacturing
+- Clean Rooms
+- Commercial HVAC
+- Food Processing
+- Data Centers
+
+Use:
+- premium outlined icons
+- minimal card design
+- hover lift animation
+- subtle blue glow
+- white luxury layout
+
+STATISTICS SECTION:
+Create premium animated statistics cards:
+- 15+ Years Experience
+- 1000+ Projects Delivered
+- 500+ Happy Clients
+- 50+ Expert Engineers
+- 24/7 Technical Support
+
+Use:
+- animated counters
+- glowing icons
+- premium white cards
+
+TECHNICAL EXCELLENCE SECTION:
+Create a futuristic infographic section showing:
+- HEPA 99.97% efficiency
+- EN1822 compliance
+- EN779 standards
+- Low pressure drop
+- High airflow optimization
+- Energy-efficient systems
+- Long service life
+
+Use:
+- glowing charts
+- animated indicators
+- airflow diagrams
+- futuristic engineering visuals
+
+AIRFLOW VISUALIZATION SECTION:
+Create a cinematic airflow animation section showing:
+
+Air Intake → Pre Filtration → Fine Filtration → HEPA Filtration → Pure Clean Air
+
+Use:
+- animated arrows
+- moving particles
+- glowing airflow waves
+- premium transitions
+- modern engineering visualization
+
+WHY AEROFLUX SECTION:
+Create a premium trust-building layout showing:
+- Engineering Excellence
+- Custom Manufacturing
+- Industrial Reliability
+- Premium Quality Standards
+- Technical Support
+- Long-lasting Performance
+
+CONTACT SECTION:
+Create a luxury modern contact section with:
+- premium contact form
+- WhatsApp CTA
+- email
+- phone
+- address
+- map placeholder
+
+Use:
+- glassmorphism UI
+- premium spacing
+- smooth hover effects
+
+FOOTER:
+Create a premium dark footer with:
+- logo
+- navigation
+- social icons
+- copyright
+- brand statement
+
+ANIMATIONS:
+Use Framer Motion for:
+- fade animations
+- scroll reveals
+- floating product motion
+- airflow movement
+- hover interactions
+- smooth page transitions
+
+TYPOGRAPHY:
+Use premium modern fonts:
+- Inter
+- Space Grotesk
+- Poppins
+
+TECH STACK:
+- React
+- Tailwind CSS
+- Framer Motion
+- Lucide React Icons
+
+TECHNICAL REQUIREMENTS:
+- fully responsive
+- SEO-friendly
+- reusable components
+- modern clean code
+- optimized performance
+- smooth scrolling
+
+IMPORTANT:
+The final result should look like a premium international industrial technology company website with cinematic visuals, luxury UI design, futuristic airflow aesthetics, and modern engineering presentation quality.
+```
